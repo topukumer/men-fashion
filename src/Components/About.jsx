@@ -7,7 +7,7 @@ const About = () => {
         {/* Image Section */}
         <div>
           <img
-            src="/About.jpg"
+            src="/men-fashion/About.jpg"
             alt="About MyShop"
             className="rounded-xl shadow-lg w-full object-cover"
           />

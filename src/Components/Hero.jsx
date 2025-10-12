@@ -5,15 +5,16 @@ const Hero = () => {
     <div className="relative w-full h-[80vh] md:h-[90vh] mt-18" id="Hero">
       {/* Desktop & Mobile Images */}
       <img
-        src="/banner.png"
-        alt="Hero Banner Desktop"
-        className="hidden md:block w-full h-full object-cover object-center"
-      />
-      <img
-        src="/banner-small.png"
-        alt="Hero Banner Mobile"
-        className="block md:hidden w-full h-full object-cover object-center"
-      />
+  src="/men-fashion/banner.png"
+  alt="Hero Banner Desktop"
+  className="hidden md:block w-full h-full object-cover object-center"
+/>
+<img
+  src="/men-fashion/banner-small.png"
+  alt="Hero Banner Mobile"
+  className="block md:hidden w-full h-full object-cover object-center"
+/>
+
 
       {/* Overlay Text */}
       <div className="container mx-auto absolute inset-0 flex flex-col items-start justify-center px-6 md:px-16">
